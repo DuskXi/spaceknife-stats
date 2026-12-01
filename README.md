@@ -1,12 +1,12 @@
 # SpaceKnife stats
 
-Traffic, stars, forks and downloads of [DuskXi/SpaceKnife](https://github.com/DuskXi/SpaceKnife), collected every day by [`.github/workflows/stats.yml`](.github/workflows/stats.yml) with [github-repo-stats](https://github.com/jgehrcke/github-repo-stats) and [`scripts/report.py`](scripts/report.py). Updated 2026-11-30 (UTC).
+Traffic, stars, forks and downloads of [DuskXi/SpaceKnife](https://github.com/DuskXi/SpaceKnife), collected every day by [`.github/workflows/stats.yml`](.github/workflows/stats.yml) with [github-repo-stats](https://github.com/jgehrcke/github-repo-stats) and [`scripts/report.py`](scripts/report.py). Updated 2026-12-01 (UTC).
 
 **Dashboard:** https://duskxi.github.io/spaceknife-stats/ · **Detailed traffic report:** https://duskxi.github.io/spaceknife-stats/report/report.html
 
 | Stars | Forks | Downloads | Views, 14 days | Clones, 14 days |
 |---:|---:|---:|---:|---:|
-| 77 | 10 | 1,609 | 397 | 148 |
+| 79 | 10 | 1,627 | 385 | 115 |
 
 ![Views per day](charts/traffic.svg)
 
@@ -18,7 +18,8 @@ Traffic, stars, forks and downloads of [DuskXi/SpaceKnife](https://github.com/Du
 
 | Day (UTC) | Views | Visitors | Clones | Cloners | Stars | Downloads |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-11-30 | — | — | — | — | 77 | 34 |
+| 2026-12-01 | — | — | — | — | 79 | 18 |
+| 2026-11-30 | 30 | 14 | 4 | 4 | 78 | 34 |
 | 2026-11-29 | 36 | 16 | 12 | 8 | 76 | 24 |
 | 2026-11-28 | 27 | 14 | 0 | 0 | 76 | 18 |
 | 2026-11-27 | 27 | 11 | 2 | 2 | 76 | 25 |
@@ -47,13 +48,12 @@ Traffic, stars, forks and downloads of [DuskXi/SpaceKnife](https://github.com/Du
 | 2026-11-04 | 12 | 5 | 61 | 2 | 34 | 14 |
 | 2026-11-03 | 26 | 11 | 6 | 4 | 34 | 32 |
 | 2026-11-02 | 29 | 10 | 7 | 5 | 34 | 9 |
-| 2026-11-01 | 11 | 3 | 1 | 1 | 32 | 6 |
 
 ## Downloads by release
 
 | Release | Downloads | Last 7 days |
 | --- | ---: | ---: |
-| v0.3.6 (pre-release) | 561 | 172 |
+| v0.3.6 (pre-release) | 579 | 165 |
 | v0.3.5 (pre-release) | 209 | 1 |
 | v0.3.4 (pre-release) | 625 | 0 |
 | v0.3.3 (pre-release) | 114 | 0 |
@@ -65,24 +65,24 @@ Traffic, stars, forks and downloads of [DuskXi/SpaceKnife](https://github.com/Du
 
 | Release | File | Downloads | Last 7 days |
 | --- | --- | ---: | ---: |
-| v0.3.6 | `SpaceKnife-0.3.6-Setup-x64.exe` | 196 | 84 |
-| v0.3.6 | `SpaceKnife-0.3.6-win-x64-portable.zip` | 171 | 55 |
-| v0.3.6 | `SpaceKnife-0.3.6-mac-arm64.dmg` | 49 | 4 |
-| v0.3.6 | `SpaceKnife-0.3.6-x86_64.AppImage` | 30 | 14 |
+| v0.3.6 | `SpaceKnife-0.3.6-Setup-x64.exe` | 207 | 79 |
+| v0.3.6 | `SpaceKnife-0.3.6-win-x64-portable.zip` | 174 | 54 |
+| v0.3.6 | `SpaceKnife-0.3.6-mac-arm64.dmg` | 52 | 6 |
+| v0.3.6 | `SpaceKnife-0.3.6-x86_64.AppImage` | 31 | 15 |
 | v0.3.6 | `SpaceKnife-0.3.6-linux-arm64-portable.tar.gz` | 19 | 0 |
-| v0.3.6 | `SpaceKnife-0.3.6-linux-x64-portable.tar.gz` | 19 | 6 |
+| v0.3.6 | `SpaceKnife-0.3.6-linux-x64-portable.tar.gz` | 19 | 3 |
 | v0.3.6 | `SpaceKnife-0.3.6-linux-x64-tauri.tar.gz` | 18 | 2 |
 | v0.3.6 | `SpaceKnife-0.3.6-mac-x64.dmg` | 13 | 0 |
-| v0.3.6 | `spaceknife_0.3.6_amd64.deb` | 13 | 4 |
+| v0.3.6 | `spaceknife_0.3.6_amd64.deb` | 13 | 3 |
 | v0.3.6 | `spaceknife-0.3.6.x86_64.rpm` | 11 | 1 |
 | v0.3.6 | `SpaceKnife-0.3.6-win-arm64-portable.zip` | 8 | 2 |
 | v0.3.6 | `SpaceKnife-0.3.6-linux-arm64-tauri.tar.gz` | 5 | 0 |
 | v0.3.6 | `SpaceKnife-0.3.6-mac-x64-portable.zip` | 5 | 0 |
 | v0.3.6 | `SpaceKnife-0.3.6-mac-arm64-portable.zip` | 4 | 0 |
-| v0.3.6 | `SHA256SUMS.txt` ¹ | 72 | 16 |
-| v0.3.6 | `SHA256SUMS-portable-win-x64.txt` ¹ | 35 | 10 |
+| v0.3.6 | `SHA256SUMS.txt` ¹ | 77 | 19 |
+| v0.3.6 | `SHA256SUMS-portable-win-x64.txt` ¹ | 37 | 11 |
 | v0.3.6 | `SHA256SUMS-mac-arm64.txt` ¹ | 11 | 2 |
-| v0.3.6 | `SHA256SUMS-portable-linux-x64.txt` ¹ | 7 | 1 |
+| v0.3.6 | `SHA256SUMS-portable-linux-x64.txt` ¹ | 7 | 0 |
 | v0.3.6 | `SpaceKnife-0.3.6-x86_64.AppImage.zsync` ¹ | 7 | 1 |
 | v0.3.6 | `SHA256SUMS-mac-x64.txt` ¹ | 6 | 0 |
 | v0.3.6 | `SHA256SUMS-portable-win-arm64.txt` ¹ | 6 | 1 |
@@ -184,11 +184,11 @@ Traffic, stars, forks and downloads of [DuskXi/SpaceKnife](https://github.com/Du
 
 | Referrer | Views | Visitors |
 | --- | ---: | ---: |
-| github.com | 63 | 27 |
-| Bing | 15 | 15 |
-| Google | 15 | 13 |
-| spaceknife.kaltsit.dev | 9 | 8 |
-| meta.appinn.net | 5 | 3 |
+| github.com | 62 | 27 |
+| Bing | 14 | 14 |
+| Google | 13 | 11 |
+| spaceknife.kaltsit.dev | 8 | 7 |
+| meta.appinn.net | 5 | 4 |
 | oschina.net | 3 | 3 |
 | doubao.com | 1 | 1 |
 | search.brave.com | 1 | 1 |
@@ -198,16 +198,16 @@ Traffic, stars, forks and downloads of [DuskXi/SpaceKnife](https://github.com/Du
 
 | Page | Views | Visitors |
 | --- | ---: | ---: |
-| `/DuskXi/SpaceKnife` | 184 | 82 |
-| `/DuskXi/SpaceKnife/releases` | 96 | 68 |
-| `/DuskXi/SpaceKnife/issues` | 21 | 12 |
-| `/DuskXi/SpaceKnife/releases/tag/v0.3.6` | 18 | 13 |
-| `/DuskXi/SpaceKnife/blob/main/README.zh-CN.md` | 16 | 13 |
-| `/DuskXi/SpaceKnife/tags` | 16 | 10 |
-| `/DuskXi/SpaceKnife/tree/main` | 8 | 8 |
-| `/DuskXi/SpaceKnife/pulls` | 8 | 6 |
-| `/DuskXi/SpaceKnife/issues/29` | 5 | 4 |
-| `/DuskXi/SpaceKnife/blob/main/docs/images/treemap-en.png` | 5 | 3 |
+| `/DuskXi/SpaceKnife` | 177 | 83 |
+| `/DuskXi/SpaceKnife/releases` | 93 | 68 |
+| `/DuskXi/SpaceKnife/issues` | 20 | 11 |
+| `/DuskXi/SpaceKnife/releases/tag/v0.3.6` | 17 | 12 |
+| `/DuskXi/SpaceKnife/blob/main/README.zh-CN.md` | 15 | 12 |
+| `/DuskXi/SpaceKnife/tags` | 13 | 9 |
+| `/DuskXi/SpaceKnife/tree/main` | 7 | 7 |
+| `/DuskXi/SpaceKnife/issues/29` | 6 | 5 |
+| `/DuskXi/SpaceKnife/actions/workflows/ci.yml` | 5 | 5 |
+| `/DuskXi/SpaceKnife/pulls` | 5 | 5 |
 
 ## Notes
 
